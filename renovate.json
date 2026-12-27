@@ -3,9 +3,6 @@
   "extends": [
     "config:recommended"
   ],
-  "minimumReleaseAge": "14 days",
-  "minimumReleaseAgeBehaviour": "timestamp-required",
-  "internalChecksFilter": "strict",
   "nix": {
     "enabled": true
   },
@@ -152,24 +149,6 @@
       "groupName": "Nix package sets"
     },
     {
-      "description": "The approved crypto/x509 security release is the only compiler age exception.",
-      "matchManagers": [
-        "gomod",
-        "custom.regex"
-      ],
-      "matchDatasources": [
-        "golang-version"
-      ],
-      "matchPackageNames": [
-        "go",
-        "demo-go"
-      ],
-      "matchJsonata": [
-        "version = '1.27.3'"
-      ],
-      "minimumReleaseAge": "0 days"
-    },
-    {
       "matchManagers": [
         "custom.regex"
       ],
@@ -178,10 +157,5 @@
       ],
       "groupName": "Go compiler"
     }
-  ],
-  "vulnerabilityAlerts": {
-    "minimumReleaseAge": "14 days",
-    "minimumReleaseAgeBehaviour": "timestamp-required",
-    "internalChecksFilter": "strict"
-  }
+  ]
 }

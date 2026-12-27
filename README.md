@@ -57,7 +57,7 @@ The dependency target prepares the module cache before the offline application b
 
 ## Dependency updates
 
-Renovate requires 14-day published timestamps for normal updates and vulnerability alerts. The exact Go 1.27.3 crypto/x509 release is the sole compiler age exception. Go module versions, compiler source and builder image update as a group. Supported-family constraints retain the qualified Go 1.27 line. Native Nix lock regeneration owns archive hashes. Package-set revisions use the maintained GitHub digest datasource's commit timestamps. The Renovate operator must support native postUpgradeTasks.installTools and allow exactly `nix --extra-experimental-features 'nix-command flakes' flake lock`.
+Renovate proposes a release as soon as it is published, without a waiting period. Go module versions, compiler source and builder image update as a group. Supported-family constraints retain the qualified Go 1.27 line. Native Nix lock regeneration owns archive hashes. Package-set revisions use the maintained GitHub digest datasource's commit timestamps. The Renovate operator must support native postUpgradeTasks.installTools and allow exactly `nix --extra-experimental-features 'nix-command flakes' flake lock`.
 
 The pinned runtime includes the [Alpine security fixes](https://alpinelinux.org/posts/Alpine-3.21.9-3.22.7-3.23.7-3.24.3-released.html), which remediates the CA compromise and core-package vulnerabilities. Its trust bundle is copied from the pinned official builder, so packaging does not resolve mutable apk packages.
 
